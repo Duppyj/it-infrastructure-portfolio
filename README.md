@@ -105,6 +105,17 @@ The measurements are my recollection of real-world tests, including competitive 
 
 This project demonstrates wireless mesh placement, hybrid wired/wireless architecture, performance-oriented troubleshooting, endpoint setup, and iterative validation without requiring permanent cable installation.
 
+## Additional case study — Residential Wi-Fi 7 mesh network deployment
+
+**Timeline:** November 2026  
+**Scope:** A separate multi-story residential property serving multiple high-performance desktop computers.
+
+- Planned and deployed a Wi-Fi 7 mesh network for the property's coverage and device requirements.
+- Selected equipment and planned node placement to balance coverage, bandwidth and the needs of the connected desktop systems.
+- Validated connectivity after installation and provided follow-up support.
+
+This was a distinct engagement from both the 2024–2025 wired-backhaul modernization and the wireless-backhaul latency optimization above. No benchmark results, exact hardware model, or additional topology details are stated for this project because those details have not been confirmed.
+
 ## Client onboarding and remote support
 
 Across independent support engagements, I take a maintainability-first approach:
@@ -128,6 +139,7 @@ Across independent support engagements, I take a maintainability-first approach:
 
 ## Additional practical experience
 
+- **Compact residential mesh deployment:** Configured a smaller household network using two Deco BE25 nodes and an Ethernet switch, supporting a family with two gamers. This is an additional independent installation; detailed topology, dates, and measured performance have not been recorded here.
 - **Personal multi-gigabit network:** 10GbE and Wi-Fi 7 infrastructure, ISP bridge mode, LAN/WAN configuration, Tailscale remote access, and Wake-on-LAN.
 - **Windows PC support:** Component compatibility, assembly, hardware and software fault isolation, repair and upgrades, BIOS/UEFI and driver updates, Windows installation and migration, system stability testing, technical issue reporting, and reliability guidance.
 

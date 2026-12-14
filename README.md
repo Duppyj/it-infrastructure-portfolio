@@ -122,6 +122,7 @@ Across independent support engagements, I take a maintainability-first approach:
 
 - Rename devices in the network management app using recognizable device types and locations, for example, replacing an opaque manufacturer-generated name with “Living Room TV” or “TCL Smart TV.”
 - Hand over the management software to clients so they retain visibility and control of their own networks.
+- Advise clients on DNS resolver options, offering Cloudflare as the preferred resolver and Google Public DNS as an alternate where appropriate. The alternate is another resolver choice, not a guaranteed strict failover sequence.
 - Offer optional delegated manager access rather than requiring clients to give me their account credentials.
 - Use client-authorized TP-Link cloud management to inspect device connectivity and configuration from a mobile device.
 - Have resolved multiple client issues remotely, avoiding an on-site visit when the issue could be addressed from the management app.
@@ -131,7 +132,7 @@ Across independent support engagements, I take a maintainability-first approach:
 - Residential network design and staged rollout
 - Wi-Fi 7 mesh networking, wired Ethernet backhaul, and network switching
 - ISP gateway bridge mode and network configuration
-- Connectivity troubleshooting, coverage assessment, and issue isolation
+- Connectivity troubleshooting, coverage assessment, issue isolation, and DNS resolver selection
 - Hardware selection, budget-aware procurement, and vendor consultation
 - Installation coordination, cable identification, and assisted connection testing
 - Client onboarding, device inventory organization, and authorized remote technical support

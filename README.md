@@ -5,6 +5,8 @@
 
 I provide hands-on technical support for residential clients, including network design and troubleshooting, Windows PC hardware and software support, device organization, client onboarding, and authorized remote administration. This portfolio documents practical projects and the reasoning behind my technical decisions.
 
+I work across a broad range of client budgets, from restoring and reusing suitable existing hardware to selecting high-end systems when performance requirements justify the investment. My goal is the appropriate solution rather than the most expensive one, balancing reliability, compatibility, performance, and cost.
+
 ## Featured case study — Two-story residential network modernization
 
 **Timeline:** Late 2024–2025 (approximate)  
@@ -105,16 +107,35 @@ The measurements are my recollection of real-world tests, including competitive 
 
 This project demonstrates wireless mesh placement, hybrid wired/wireless architecture, performance-oriented troubleshooting, endpoint setup, and iterative validation without requiring permanent cable installation.
 
-## Additional case study — Residential Wi-Fi 7 mesh network deployment
+## Case study — Budget-conscious home network and PC restoration
 
-**Timeline:** November 2026  
-**Scope:** A separate multi-story residential property serving multiple high-performance desktop computers.
+**Scope:** Smaller family residence with two gamers and everyday internet and smart-TV needs.  
+**Timeline:** Date not retained.  
+**My responsibilities:** Equipment selection, mesh configuration, endpoint connectivity, existing PC restoration, and household coverage improvement.
 
-- Planned and deployed a Wi-Fi 7 mesh network for the property's coverage and device requirements.
-- Selected equipment and planned node placement to balance coverage, bandwidth and the needs of the connected desktop systems.
-- Validated connectivity after installation and provided follow-up support.
+### Challenge
 
-This was a distinct engagement from both the 2024–2025 wired-backhaul modernization and the wireless-backhaul latency optimization above. No benchmark results, exact hardware model, or additional topology details are stated for this project because those details have not been confirmed.
+The household experienced daily network drops, to the point that family members avoided using their smart TVs. Two gamers also needed dependable connections upstairs. Rather than assume the family needed flagship hardware or entirely new computers, I selected equipment around its actual usage and restored an existing PC dating to approximately 2013.
+
+### Configuration
+
+- Placed the primary TP-Link Deco BE25 in the living room to improve connectivity for the household's shared devices, including smart TVs.
+- Added a second Deco BE25 upstairs with an Ethernet switch, connecting the restored PC and an Xbox Series S by Ethernet.
+- Restored and reused the older PC instead of requiring a new build. The repair steps and exact components are not retained in this case study.
+- Selected a compact two-node mesh configuration rather than a more costly flagship deployment. The inter-node backhaul medium was not confirmed; only the wired endpoint connections are documented.
+
+```mermaid
+flowchart TD
+    Main["Primary Deco BE25 · living room"] ---|"Mesh link"| Upper["Secondary Deco BE25 · upstairs"]
+    Main -. "Wi-Fi coverage" .-> Devices["Shared household devices"]
+    Upper -->|"Ethernet"| Switch["Ethernet switch"]
+    Switch -->|"Ethernet"| PC["Restored PC · circa 2013"]
+    Switch -->|"Ethernet"| Xbox["Xbox Series S"]
+```
+
+### Outcome
+
+Expanded usable coverage for the household while providing wired connections for both upstairs gaming endpoints. This work illustrates practical network design, reuse of existing equipment, and a client-centered balance between cost, functionality, and reliability. No retained speed or latency measurements are available for this particular deployment.
 
 ## Client onboarding and remote support
 
@@ -133,14 +154,14 @@ Across independent support engagements, I take a maintainability-first approach:
 - Wi-Fi 7 mesh networking, wired Ethernet backhaul, and network switching
 - ISP gateway bridge mode and network configuration
 - Connectivity troubleshooting, coverage assessment, issue isolation, and DNS resolver selection
-- Hardware selection, budget-aware procurement, and vendor consultation
+- Hardware selection across budgets, cost-effective refurbishment and hardware reuse, and vendor consultation
 - Installation coordination, cable identification, and assisted connection testing
 - Client onboarding, device inventory organization, and authorized remote technical support
 - Technical documentation and dependable follow-up
 
 ## Additional practical experience
 
-- **Compact residential mesh deployment:** Configured a smaller household network using two Deco BE25 nodes and an Ethernet switch, supporting a family with two gamers. This is an additional independent installation; detailed topology, dates, and measured performance have not been recorded here.
+- **Additional residential Wi-Fi 7 mesh deployment (November 2026):** A separate multi-story residential engagement serving multiple high-performance desktops. Planned installation and node placement around coverage and device requirements, selected equipment, validated connectivity, and provided follow-up support. Similar in scope to the wireless-backhaul project above; listed here as an additional independent deployment rather than a repetitive full case study.
 - **Personal multi-gigabit network:** 10GbE and Wi-Fi 7 infrastructure, ISP bridge mode, LAN/WAN configuration, Tailscale remote access, and Wake-on-LAN.
 - **Windows PC support:** Component compatibility, assembly, hardware and software fault isolation, repair and upgrades, BIOS/UEFI and driver updates, Windows installation and migration, system stability testing, technical issue reporting, and reliability guidance.
 

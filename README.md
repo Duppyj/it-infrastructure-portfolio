@@ -1,7 +1,7 @@
 # IT Infrastructure & Technical Support Portfolio
 
 **Joshua Tapia** · Independent IT Support Technician  
-[LinkedIn](https://www.linkedin.com/in/joshua-t-401738212/)
+[LinkedIn](https://www.linkedin.com/in/1joshuatapia/)
 
 I provide hands-on technical support for residential clients, including network design and troubleshooting, Windows PC hardware and software support, device organization, client onboarding, and authorized remote administration. This portfolio documents practical projects and the reasoning behind my technical decisions.
 
